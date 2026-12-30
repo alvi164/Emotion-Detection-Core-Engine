@@ -1,0 +1,2 @@
+# Development / lint tooling only (no TensorFlow needed for linting).
+ruff>=0.6,<1.0
