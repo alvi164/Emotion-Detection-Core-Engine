@@ -1,0 +1,34 @@
+# Virtual environments
+emotion_env/
+env/
+venv/
+.venv/
+
+# Python caching / build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Model weights: do not commit new weights to Git.
+# NOTE: emotion_model.h5 is already tracked (~28 MB), so this rule does not
+# untrack it. See README "Model file & Git LFS" for the manual migration plan
+# (GitHub Release asset or Git LFS) before removing it from the repository.
+*.h5
+*.keras
+*.pkl
+*.weights
+checkpoints/
+
+# DeepFace downloads its own weights locally
+.deepface/
+
+# Local IDE configurations (Visual Studio state was previously committed)
+.vs/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

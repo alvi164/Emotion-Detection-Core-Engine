@@ -1,0 +1,10 @@
+# Runtime dependencies (both inference paths + training).
+# Ranges are pinned to major-compatible versions; exact versions were not
+# recorded for the original training run, so verify on your machine.
+# Python 3.10-3.12 recommended for TensorFlow compatibility.
+tensorflow>=2.16,<2.20
+opencv-python>=4.9,<5.0
+numpy>=1.26,<2.0
+# Only needed for final_detection.py (DeepFace inference path).
+# DeepFace downloads its own pretrained weights on first run.
+deepface>=0.0.93,<0.1
